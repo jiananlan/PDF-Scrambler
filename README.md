@@ -35,11 +35,11 @@ pip install pikepdf
 ### 使用方法
 
 1. 将你的 PDF 文件放置在项目根目录。
-2. 修改 `main.py` 中的输入输出文件名。
+2. 修改 `run_me.py` 中的输入输出文件名。
 3. 运行程序：
 
 ```bash
-python main.py
+python run_me.py
 
 ```
 
